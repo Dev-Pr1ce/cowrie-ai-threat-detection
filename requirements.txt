@@ -1,0 +1,4 @@
+# Only required for the original ML experiment (the final ML script is not archived).
+# Archived Python rule and summary scripts use the Python standard library.
+numpy
+scikit-learn
