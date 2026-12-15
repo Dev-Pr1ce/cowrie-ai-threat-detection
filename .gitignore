@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Cowrie research data and generated reports
+/data/*
+!/data/README.md
+/reports/*
+!/reports/.gitkeep
+
+# Logs and packet captures
+*.log
+*.pcap
+*.pcapng
+
+# Virtual machines and model files
+*.vmdk
+*.vdi
+*.vmem
+*.ova
+*.ovf
+*.iso
+*.gguf
+wheels/
+models/
+ml-env/
